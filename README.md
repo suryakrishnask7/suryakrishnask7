@@ -8,7 +8,7 @@
 
 I enjoy turning random ideas into working products, exploring how systems work under the hood, and building things that solve actual problems. Passionate about software engineering, game development, and experimenting with emerging technologies.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Under_Construction-555555?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/suryakrishnask7)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://surya-krishna.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suryakrishnask/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/suryakrishnask7)
 
@@ -124,7 +124,7 @@ A Spotify-powered application that transforms listening history into personalize
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suryakrishnask/)
 [![GitHub](https://img.shields.io/badge/GitHub-suryakrishnask7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/suryakrishnask7)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-555555?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/suryakrishnask7)
+[![Portfolio](https://img.shields.io/badge/Portfolio-surya--krishna.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://surya-krishna.vercel.app)
 
 </div>
 
